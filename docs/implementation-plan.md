@@ -127,6 +127,6 @@ use mono with more repeats, then use a different radio.
 |---|---|---|
 | STM32 HAL | BSD-3-Clause | In use |
 | ESP-IDF | Apache-2.0 | Transmitter |
-| nRF24/RF24 | GPL-2.0 | Avoid; write a small driver so the project licence stays open |
+| nRF24/RF24 | GPL-2.0 | Avoid; write a small driver to keep the project MIT-only |
 | Shine (MP3 encoder) | LGPL-2.0 | Only if step 6 needs it |
 | Helix (MP3 decoder) | RealNetworks RPSL | Check the terms before using it in step 6 |

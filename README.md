@@ -47,3 +47,7 @@ Folders are added as each step needs them.
 | `common/` | Shared ADPCM and packet code |
 | `transmitter/` | ESP32 firmware |
 | `speaker/` | STM32F411 firmware |
+
+## License
+
+[MIT](LICENSE)
