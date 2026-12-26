@@ -16,6 +16,9 @@ Disconnect USB before changing any wires.
 | GAIN | not connected | 9 dB gain |
 | SD | not connected | The board plays (L+R)/2 |
 
+The same connections are on the right side of the
+[speaker circuit diagram](circuit-speaker.svg). Leave out the nRF24 for this step.
+
 Connect a 4-8 ohm speaker to the `+` and `-` outputs. **Do not connect either
 output to ground**: both are driven, so grounding one shorts the amplifier.
 

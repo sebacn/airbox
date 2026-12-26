@@ -46,6 +46,12 @@ Every packet carries its decoder state, so a speaker recovers straight after a l
 Power the nRF24 from 3.3 V only, with a 10-100 uF capacitor across VCC and GND
 at the module.
 
+### Circuit diagrams
+
+![Transmitter circuit](circuit-transmitter.svg)
+
+![Speaker circuit](circuit-speaker.svg)
+
 ## Steps
 
 ### 1. Test tone
