@@ -27,6 +27,8 @@ These are design targets. They have not been measured on hardware yet.
 
 ## Roadmap
 
+Details and checks: [docs/implementation-plan.md](docs/implementation-plan.md). To begin: [docs/step-1-test-tone.md](docs/step-1-test-tone.md).
+
 1. STM32 + MAX98357A: test tone over I2S
 2. ESP32 to STM32 over nRF24: packet loss test at real distances
 3. Broadcast a stored ADPCM clip to one speaker
