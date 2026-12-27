@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 860" width="1560" height="860" font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect width="1560" height="860" fill="#fff"/>
+<text x="40" y="52" font-size="30" text-anchor="start" fill="#222" font-weight="bold">airbox speaker (receiver)</text>
+<text x="40" y="84" font-size="18" text-anchor="start" fill="#555">One per speaker. Pin names are as printed on the boards.</text>
+<rect x="60" y="190" width="230" height="475" rx="6" fill="#f7f9fc" stroke="#222" stroke-width="2.5"/>
+<text x="76" y="224" font-size="18" text-anchor="start" fill="#222" font-weight="bold">U2</text>
+<text x="76" y="248" font-size="20" text-anchor="start" fill="#222" font-weight="bold">nRF24L01+</text>
+<text x="76" y="270" font-size="15" text-anchor="start" fill="#555">2.4 GHz radio</text>
+<line x1="290" y1="240" x2="680" y2="240" stroke="#e07000" stroke-width="3" stroke-linecap="round"/>
+<text x="278" y="246" font-size="18" text-anchor="end" fill="#222">VCC</text>
+<text x="298" y="232" font-size="14" text-anchor="start" fill="#777">2</text>
+<text x="692" y="246" font-size="18" text-anchor="start" fill="#222">3V3</text>
+<line x1="290" y1="340" x2="680" y2="340" stroke="#222222" stroke-width="3" stroke-linecap="round"/>
+<text x="278" y="346" font-size="18" text-anchor="end" fill="#222">GND</text>
+<text x="298" y="332" font-size="14" text-anchor="start" fill="#777">1</text>
+<text x="692" y="346" font-size="18" text-anchor="start" fill="#222">G</text>
+<line x1="290" y1="395" x2="680" y2="395" stroke="#1565c0" stroke-width="3" stroke-linecap="round"/>
+<text x="278" y="401" font-size="18" text-anchor="end" fill="#222">SCK</text>
+<text x="298" y="387" font-size="14" text-anchor="start" fill="#777">5</text>
+<text x="692" y="401" font-size="18" text-anchor="start" fill="#222">A5</text>
+<line x1="290" y1="440" x2="680" y2="440" stroke="#1565c0" stroke-width="3" stroke-linecap="round"/>
+<text x="278" y="446" font-size="18" text-anchor="end" fill="#222">MISO</text>
+<text x="298" y="432" font-size="14" text-anchor="start" fill="#777">7</text>
+<text x="692" y="446" font-size="18" text-anchor="start" fill="#222">A6</text>
+<line x1="290" y1="485" x2="680" y2="485" stroke="#1565c0" stroke-width="3" stroke-linecap="round"/>
+<text x="278" y="491" font-size="18" text-anchor="end" fill="#222">MOSI</text>
+<text x="298" y="477" font-size="14" text-anchor="start" fill="#777">6</text>
+<text x="692" y="491" font-size="18" text-anchor="start" fill="#222">A7</text>
+<line x1="290" y1="530" x2="680" y2="530" stroke="#7b1fa2" stroke-width="3" stroke-linecap="round"/>
+<text x="278" y="536" font-size="18" text-anchor="end" fill="#222">CSN</text>
+<text x="298" y="522" font-size="14" text-anchor="start" fill="#777">4</text>
+<text x="692" y="536" font-size="18" text-anchor="start" fill="#222">A4</text>
+<line x1="290" y1="575" x2="680" y2="575" stroke="#7b1fa2" stroke-width="3" stroke-linecap="round"/>
+<text x="278" y="581" font-size="18" text-anchor="end" fill="#222">CE</text>
+<text x="298" y="567" font-size="14" text-anchor="start" fill="#777">3</text>
+<text x="692" y="581" font-size="18" text-anchor="start" fill="#222">B0</text>
+<line x1="290" y1="620" x2="680" y2="620" stroke="#7b1fa2" stroke-width="3" stroke-linecap="round"/>
+<text x="278" y="626" font-size="18" text-anchor="end" fill="#222">IRQ</text>
+<text x="298" y="612" font-size="14" text-anchor="start" fill="#777">8</text>
+<text x="692" y="626" font-size="18" text-anchor="start" fill="#222">B1</text>
+<circle cx="365" cy="240" r="6" fill="#e07000"/>
+<circle cx="365" cy="340" r="6" fill="#222222"/>
+<line x1="365" y1="240" x2="365" y2="283.0" stroke="#e07000" stroke-width="3" stroke-linecap="round"/>
+<line x1="365" y1="297.0" x2="365" y2="340" stroke="#222222" stroke-width="3" stroke-linecap="round"/>
+<line x1="347" y1="283.0" x2="383" y2="283.0" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="347" y1="297.0" x2="383" y2="297.0" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<text x="339" y="277.0" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">+</text>
+<text x="391" y="287.0" font-size="16" text-anchor="start" fill="#222" font-weight="bold">C1</text>
+<text x="391" y="306.0" font-size="16" text-anchor="start" fill="#222">10–100 µF</text>
+<circle cx="505" cy="240" r="6" fill="#e07000"/>
+<circle cx="505" cy="340" r="6" fill="#222222"/>
+<line x1="505" y1="240" x2="505" y2="283.0" stroke="#e07000" stroke-width="3" stroke-linecap="round"/>
+<line x1="505" y1="297.0" x2="505" y2="340" stroke="#222222" stroke-width="3" stroke-linecap="round"/>
+<line x1="487" y1="283.0" x2="523" y2="283.0" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="487" y1="297.0" x2="523" y2="297.0" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<text x="531" y="287.0" font-size="16" text-anchor="start" fill="#222" font-weight="bold">C2</text>
+<text x="531" y="306.0" font-size="16" text-anchor="start" fill="#222">100 nF</text>
+<rect x="680" y="190" width="240" height="475" rx="6" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="800.0" y="138" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">U1  Black Pill V3.0</text>
+<text x="800.0" y="162" font-size="16" text-anchor="middle" fill="#555">STM32F411CEU6, powered by USB-C (5 V)</text>
+<rect x="1110" y="190" width="220" height="430" rx="6" fill="#f7f9fc" stroke="#222" stroke-width="2.5"/>
+<text x="1316" y="224" font-size="18" text-anchor="end" fill="#222" font-weight="bold">U3</text>
+<text x="1316" y="248" font-size="20" text-anchor="end" fill="#222" font-weight="bold">MAX98357A</text>
+<text x="1316" y="270" font-size="15" text-anchor="end" fill="#555">I2S amplifier</text>
+<line x1="920" y1="240" x2="1110" y2="240" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<text x="908" y="246" font-size="18" text-anchor="end" fill="#222">5V</text>
+<text x="1122" y="246" font-size="18" text-anchor="start" fill="#222">Vin</text>
+<line x1="920" y1="340" x2="1110" y2="340" stroke="#222222" stroke-width="3" stroke-linecap="round"/>
+<text x="908" y="346" font-size="18" text-anchor="end" fill="#222">G</text>
+<text x="1122" y="346" font-size="18" text-anchor="start" fill="#222">GND</text>
+<line x1="920" y1="395" x2="1110" y2="395" stroke="#00796b" stroke-width="3" stroke-linecap="round"/>
+<text x="908" y="401" font-size="18" text-anchor="end" fill="#222">B12</text>
+<text x="1122" y="401" font-size="18" text-anchor="start" fill="#222">LRC</text>
+<line x1="920" y1="440" x2="1110" y2="440" stroke="#00796b" stroke-width="3" stroke-linecap="round"/>
+<text x="908" y="446" font-size="18" text-anchor="end" fill="#222">B13</text>
+<text x="1122" y="446" font-size="18" text-anchor="start" fill="#222">BCLK</text>
+<line x1="920" y1="485" x2="1110" y2="485" stroke="#00796b" stroke-width="3" stroke-linecap="round"/>
+<text x="908" y="491" font-size="18" text-anchor="end" fill="#222">B15</text>
+<text x="1122" y="491" font-size="18" text-anchor="start" fill="#222">DIN</text>
+<line x1="1076" y1="530" x2="1110" y2="530" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="1068" y1="522" x2="1084" y2="538" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="1068" y1="538" x2="1084" y2="522" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<text x="1122" y="536" font-size="18" text-anchor="start" fill="#222">GAIN</text>
+<text x="1058" y="536" font-size="15" text-anchor="end" fill="#777">not connected</text>
+<line x1="1076" y1="575" x2="1110" y2="575" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="1068" y1="567" x2="1084" y2="583" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<line x1="1068" y1="583" x2="1084" y2="567" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+<text x="1122" y="581" font-size="18" text-anchor="start" fill="#222">SD</text>
+<text x="1058" y="581" font-size="15" text-anchor="end" fill="#777">not connected</text>
+<circle cx="995" cy="240" r="6" fill="#c62828"/>
+<circle cx="995" cy="340" r="6" fill="#222222"/>
+<line x1="995" y1="240" x2="995" y2="283.0" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<line x1="995" y1="297.0" x2="995" y2="340" stroke="#222222" stroke-width="3" stroke-linecap="round"/>
+<line x1="977" y1="283.0" x2="1013" y2="283.0" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="977" y1="297.0" x2="1013" y2="297.0" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<text x="969" y="277.0" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">+</text>
+<text x="1021" y="287.0" font-size="16" text-anchor="start" fill="#222" font-weight="bold">C3</text>
+<text x="1021" y="306.0" font-size="16" text-anchor="start" fill="#222">220 µF</text>
+<line x1="1330" y1="395" x2="1420" y2="395" stroke="#5d4037" stroke-width="3" stroke-linecap="round"/>
+<text x="1316" y="402" font-size="24" text-anchor="end" fill="#222" font-weight="bold">+</text>
+<line x1="1330" y1="465" x2="1420" y2="465" stroke="#5d4037" stroke-width="3" stroke-linecap="round"/>
+<text x="1316" y="472" font-size="24" text-anchor="end" fill="#222" font-weight="bold">−</text>
+<rect x="1420" y="381" width="28" height="98" rx="6" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M1448 381 L1492 349 L1492 511 L1448 479 Z" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="1440" y="547" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">LS1</text>
+<text x="1440" y="571" font-size="16" text-anchor="middle" fill="#222">4–8 Ω, 3 W</text>
+<rect x="45" y="166" width="590" height="522" rx="6" fill="none" stroke="#999" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="60" y="154" font-size="16" text-anchor="start" fill="#666">Needed from step 2. Leave out for the test tone.</text>
+<text x="60" y="730" font-size="17" text-anchor="start" fill="#222">•  U2 runs on 3.3 V only: 5 V on VCC can destroy it. Fit C1 and C2 right at the module.</text>
+<text x="60" y="758" font-size="17" text-anchor="start" fill="#222">•  Never connect LS1 + or − to ground: both outputs are driven.</text>
+<text x="60" y="786" font-size="17" text-anchor="start" fill="#222">•  U2 numbers are nRF24 header pins. Find pin 1 (GND) before applying power.</text>
+<text x="60" y="814" font-size="17" text-anchor="start" fill="#222">•  C3 is recommended for loud playback and optional for the test tone. Rate C1 and C3 at 10 V or more.</text>
+</svg>
